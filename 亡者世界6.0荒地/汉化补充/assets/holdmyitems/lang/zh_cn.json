@@ -1,0 +1,17 @@
+{
+ "holdmyitems.configuration.animations": "动画",
+ "holdmyitems.configuration.positions": "位置",
+ "holdmyitems.configuration.misc": "杂项",
+ "holdmyitems.configuration.modRenderExclusions": "模组渲染排除",
+ "holdmyitems.configuration.animationSpeed": "动画速度",
+ "holdmyitems.configuration.enableSwimmingAnimation": "游泳动画",
+ "holdmyitems.configuration.swingSpeed": "挥动速度",
+ "holdmyitems.configuration.enableClimbAndCrawlAnimation": "攀爬与匍匐动画",
+ "holdmyitems.configuration.enablePunchingAnimation": "出拳动画",
+ "holdmyitems.configuration.viewmodelXOffset": "视图模型 X 偏移",
+ "holdmyitems.configuration.viewmodelYOffset": "视图模型 Y 偏移",
+ "holdmyitems.configuration.viewmodelZOffset": "视图模型 Z 偏移",
+ "holdmyitems.configuration.mb3DCompat": "MB3D 兼容",
+ "holdmyitems.configuration.modsThatHandleTheirOwnRendering": "自行处理渲染的模组",
+ "holdmyitems.configuration.disabledItems": "物品渲染排除"
+}

@@ -1,0 +1,23 @@
+{
+ "tooltip.libtooltips.generic.shift_up": "§7⏬ [<ltkeybind>keybind=key.libtooltips.expand;§7</ltkeybind>§7] ⏬",
+ "tooltip.libtooltips.generic.shift_down": "§7⏫ [<ltkeybind>keybind=key.libtooltips.expand;§7</ltkeybind>§7] ⏫",
+ "tooltip.libtooltips.generic.empty": "",
+ "key.category.libtooltips.libtooltips": "LibTooltips",
+ "key.libtooltips.expand": "展开提示框",
+ "libtooltips.configuration.enable_tooltips": "启用提示框",
+ "libtooltips.configuration.line_before": "描述前空一行",
+ "libtooltips.configuration.line_before.tooltip": "在 [shift] 之后、描述之前加一个空行",
+ "libtooltips.configuration.line_after": "描述后空一行",
+ "libtooltips.configuration.line_after.tooltip": "在描述之后加一个空行",
+ "libtooltips.configuration.default_color": "描述颜色",
+ "libtooltips.configuration.default_color.tooltip": "用作提示框基色的颜色。值为整数颜色（可使用在线取色器）",
+ "libtooltips.configuration.title": "LibTooltip 的配置",
+ "tooltip.namespace.path.0": "多么花哨的 <ltrgb>RGB 彩虹</ltrgb> 提示框！",
+ "tooltip.namespace.path.1": "看，它还支持好几行，哇",
+ "tooltip.namespace.path.2": "为避免与其他文本处理 API 不兼容，",
+ "tooltip.namespace.path.3": "建议标签使用非通用名称，比如 'ltrgb' 而不是 'rgb'",
+ "tooltip.namespace.path.4": "hide",
+ "tooltip.namespace.path.5": "把一行设为 'hide' 会让后面的行不再显示。",
+ "tooltip.namespace.path.6": "这在翻译时很有用：不同语言的文本可能比默认的少几行。",
+ "tooltip.always.namespace.path.0": "这个提示框会始终显示！"
+}

@@ -1,0 +1,19 @@
+{
+ "menu.lostbeats.by_building": "按建筑",
+ "menu.lostbeats.by_multi_building": "按多建筑",
+ "menu.lostbeats.by_city_style": "按城市风格",
+ "menu.lostbeats.by_event": "按事件",
+ "menu.lostbeats.yield_to_lower_priority": "让位",
+ "menu.lostbeats.yield_to_lower_priority.true": "是",
+ "menu.lostbeats.yield_to_lower_priority.true.tooltip": "当选出新的条件集时，属于低优先级条件的曲目会立即开始播放。",
+ "menu.lostbeats.yield_to_lower_priority.false": "否",
+ "menu.lostbeats.yield_to_lower_priority.false.tooltip": "当选出新的条件集时，属于低优先级条件的曲目会等当前曲目播完再开始播放。",
+ "menu.lostbeats.edit": "编辑",
+ "menu.lostbeats.edit_song_regexes": "编辑歌曲正则",
+ "menu.lostbeats.edit_song_regexes.tooltip": "编辑用于判断哪些声音算音乐的正则表达式",
+ "menu.lostbeats.song_regexes": "歌曲正则",
+ "menu.lostbeats.add_regex": "添加正则",
+ "menu.lostbeats.add_regex_tooltip": "向歌曲正则列表添加一个新的正则",
+ "menu.lostbeats.delete_regex": "删除正则",
+ "menu.lostbeats.delete_regex_tooltip": "从歌曲正则列表中删除所选正则"
+}

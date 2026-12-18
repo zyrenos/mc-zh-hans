@@ -1,0 +1,15 @@
+{
+ "fancytabsections.configuration.index_expanded": "展开索引",
+ "itemGroup.fancytabsections.fancy_things": "[FTS 开发用] 闪亮之物",
+ "itemGroup.fancytabsections.dirty_tools": "[FTS 开发用] 脏工具",
+ "section.fancytabsections.shiny_things": "闪亮之物",
+ "section.fancytabsections.pretty_things": "漂亮宝贝！",
+ "section.fancytabsections.secret_things": "名字超长用来展示滚动效果的神秘分区……",
+ "section.fancytabsections.hotbar": "正确的快捷栏顺序",
+ "section.fancytabsections.dirt": "泥土",
+ "section.fancytabsections.stone": "石头",
+ "section.fancytabsections.colors": "色彩！",
+ "section.fancytabsections.empty": "空分区……",
+ "section.fancytabsections.very_dirty_tools": "非常脏的工具",
+ "section.fancytabsections.decently_dirty_tools": "比较脏的工具"
+}

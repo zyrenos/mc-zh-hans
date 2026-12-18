@@ -1,0 +1,17 @@
+{
+ "createWorld.customize.lostworlds.title": "Lost Worlds 设置",
+ "createWorld.customize.lostworlds.caves.description": "在一个遍布洞穴的世界里游玩。配合 Lost Cities 可让这些洞穴里充满城市。使用 Lost Cities 的 'cavern' 预设",
+ "createWorld.customize.lostworlds.caves": "洞穴",
+ "createWorld.customize.lostworlds.islands.description": "在一个遍布岛屿的世界里游玩。配合 Lost Cities 可用 'floating' 预设让岛上遍布城市。",
+ "createWorld.customize.lostworlds.islands": "岛屿",
+ "createWorld.customize.lostworlds.spheres.description": "在一个充满球体的虚空世界里游玩。配合 Lost Cities 可用包含城市的球体填满这片虚空。与 Lost Cities 的 'space' 预设配合使用",
+ "createWorld.customize.lostworlds.spheres": "球体",
+ "createWorld.customize.lostworlds.normal.description": "这是一个普通世界，不过选择 'Wastes' 世界类型时可以玩到荒原。与 Lost Cities 的 'biosphere' 预设配合使用",
+ "createWorld.customize.lostworlds.normal": "普通",
+ "createWorld.customize.lostworlds.atlantis.description": "这是一个普通世界，只不过一切都泡在水里（海平面 90）。与 Lost Cities 的 'atlantis' 预设配合使用",
+ "createWorld.customize.lostworlds.atlantis": "亚特兰蒂斯",
+ "createWorld.customize.lostworlds.cavespheres": "洞穴球体",
+ "createWorld.customize.lostworlds.cavespheres.description": "在一个遍布洞穴和球体的世界里游玩。配合 Lost Cities 可让这些洞穴里充满城市。使用 Lost Cities 的 'biosphere_caves' 预设",
+ "generator.lostworlds.lost_worlds": "失落世界",
+ "generator.lostworlds.lost_worlds_wastes": "失落世界（荒原）"
+}

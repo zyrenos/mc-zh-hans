@@ -1,0 +1,15 @@
+{
+ "item.opacbonusclaims.common_claim": "额外认领 +1",
+ "item.opacbonusclaims.uncommon_claim": "额外认领 +3",
+ "item.opacbonusclaims.rare_claim": "额外认领 +5",
+ "item.opacbonusclaims.epic_claim": "额外认领 +10",
+ "item.opacbonusclaims.common_forceload": "额外强加载 +1",
+ "item.opacbonusclaims.uncommon_forceload": "额外强加载 +3",
+ "item.opacbonusclaims.rare_forceload": "额外强加载 +5",
+ "item.opacbonusclaims.epic_forceload": "额外强加载 +10",
+ "item_group.opacbonusclaims.main": "OPAC 额外认领",
+ "message.opacbonusclaims.claims.added": "为 %s 添加了 %d 个额外认领。总计：%d",
+ "message.opacbonusclaims.claims.removed": "为 %s 移除了 %d 个额外认领。总计：%d",
+ "message.opacbonusclaims.forceloads.added": "为 %s 添加了 %d 个额外强加载。总计：%d",
+ "message.opacbonusclaims.forceloads.removed": "为 %s 移除了 %d 个额外强加载。总计：%d"
+}
